@@ -11,10 +11,10 @@ Coming soon...
 
 | PHP Version | Images                                         | PHP Status |
 |------------|-------------------------------------------------|------------------|
-| PHP 8.5.12 | `fluentthinking/runphp:8.5.12-v0.37.0` `latest` | Active |
-| PHP 8.4.27 | `fluentthinking/runphp:8.4.27-v0.37.0`          | Active |
-| PHP 8.3.36 | `fluentthinking/runphp:8.3.36-v0.37.0`          | Security only |
-| PHP 8.2.35 | `fluentthinking/runphp:8.2.35-v0.37.0`          | Security only |
+| PHP 8.5.13 | `fluentthinking/runphp:8.5.13-v0.38.0` `latest` | Active |
+| PHP 8.4.28 | `fluentthinking/runphp:8.4.28-v0.38.0`          | Active |
+| PHP 8.3.37 | `fluentthinking/runphp:8.3.37-v0.38.0`          | Security only |
+| PHP 8.2.36 | `fluentthinking/runphp:8.2.36-v0.38.0`          | Security only |
 | PHP 8.1.34 | `fluentthinking/runphp:8.1.34-v0.34.1`          | EOL |
 
 **Debian 11 (Bullseye), Apache**
@@ -199,7 +199,7 @@ If you need to build your own base images (this repo)...
 docker build \
   --platform linux/amd64 \
   --build-arg TAG_NAME=dev \
-  --build-arg BUILD_PHP_VER=8.5.12 \
-  --build-arg BUILD_FOUNDATION_SUFFIX=v0.37.0 \
+  --build-arg BUILD_PHP_VER=8.5.13 \
+  --build-arg BUILD_FOUNDATION_SUFFIX=v0.38.0 \
   -t runphp:dev .
 ```
